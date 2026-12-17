@@ -1,0 +1,26 @@
+#container{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   flex-direction: column;
+     border: 2px solid rebeccapurple;
+}
+
+#card{
+    border: 2px solid rebeccapurple;
+    width: 400px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+#child{
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+   margin-top: 100px;
+}
